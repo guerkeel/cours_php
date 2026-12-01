@@ -13,6 +13,6 @@
     <title>Document</title>
 </head>
 <body>
-    <p> PC Portable Dell: <?= $priceWithTax ?> euros HT<?= getPriceWithVAT($priceWithTax, 20) ?> euros TTC</p>
+    <p> PC Portable Dell: <?= $priceWithTax ?> euros HT <?= getPriceWithVAT($priceWithTax, 20) ?> euros TTC</p>
 </body>
 </html>
