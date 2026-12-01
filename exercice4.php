@@ -1,0 +1,20 @@
+<?php
+    $user = [
+        "first_name" => "Bahgat", 
+        "last_name" => "Bahgat", 
+        "email" => "b.g@gmail.com"
+    ];
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 4</title>
+</head>
+<body>
+    <h1> <?= $user["first_name"] ?> <?= $user["last_name"] ?> </h1>
+    <p> <?= $user["email"] ?> </p>
+</body>
+</html>
