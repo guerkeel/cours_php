@@ -1,5 +1,5 @@
 <?php
-    function surface($longueur, $largeur) {
+    function surface(int $longueur, int $largeur):int {
         return $longueur*$largeur;
     }
 ?>

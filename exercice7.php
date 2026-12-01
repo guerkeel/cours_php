@@ -1,5 +1,5 @@
 <?php
-    function getPriceWithVAT($price, $vat) {
+    function getPriceWithVAT(float $price, float $vat):float{
         return $price + ($price*$vat/100);
     }
     $priceWithTax = 1000
