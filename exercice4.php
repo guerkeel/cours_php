@@ -1,7 +1,7 @@
 <?php
     $user = [
-        "first_name" => "Bahgat", 
-        "last_name" => "Bahgat", 
+        "first_name" => "G", 
+        "last_name" => "B", 
         "email" => "b.g@gmail.com"
     ];
 ?>
