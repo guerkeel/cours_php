@@ -1,5 +1,5 @@
 <?php
-
+    // http://localhost/cours_php/exercice9.php?prenom=Alan
 ?>
 
 <!DOCTYPE html>
